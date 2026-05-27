@@ -1,0 +1,14 @@
+Package: ds6021c
+Type: Package
+Title: External Data Generator for DS 6021
+Version: 0.1.0
+Author: Thomas Stewart
+Maintainer: Thomas Stewart <thomas.stewart@virginia.edu>
+Description: Provides the external_data() function for generating synthetic
+    datasets used in DS 6021.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: Rcpp (>= 1.0.0)
+LinkingTo: Rcpp
+RoxygenNote: 7.3.2

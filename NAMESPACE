@@ -1,0 +1,3 @@
+useDynLib(ds6021c, .registration = TRUE)
+importFrom(Rcpp, sourceCpp)
+export(external_data)
